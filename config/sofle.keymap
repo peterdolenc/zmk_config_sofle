@@ -44,6 +44,11 @@
             key-positions = <23 35>;
         };
 
+        gaming {
+            bindings = <&tog 7>;
+            key-positions = <5 6>;
+        };
+
         backspace {
             bindings = <&kp BACKSPACE>;
             key-positions = <10 11>;
@@ -332,6 +337,18 @@
 &trans  &trans  &trans  &trans  &trans  &trans                  &kp BACKSPACE  &kp LEFT    &kp DOWN    &kp RIGHT     &kp PG_DN  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans         &trans      &trans      &trans        &trans      &trans
                 &trans  &trans  &trans  &trans  &trans  &trans  &trans         &trans      &trans      &trans
+            >;
+        };
+
+        /* 7 */
+        navi {
+            display-name = "gaming";
+            bindings = <
+&trans  &trans  &trans  &trans  &trans  &trans                        &trans      &trans      &trans      &trans        &trans      &trans
+&trans  &trans  &kp W   &kp E   &kp R   &trans                        &trans      &trans      &trans      &trans        &trans      &trans
+&trans  &kp A   &kp S   &kp D   &kp F   &trans                        &trans      &trans      &trans      &trans        &trans      &trans
+&trans  &kp Z   &kp X   &kp C   &kp V   &trans    &trans     &trans   &trans      &trans      &trans      &trans        &trans      &trans
+                &kp J   &trans  &kp K   &kp ENTER &kp SPACE  &kp DEL  &trans      &trans      &trans
             >;
         };
         
