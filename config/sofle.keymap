@@ -300,7 +300,7 @@
         };
 
         /* 7 */
-        navi {
+        gaming {
             display-name = "gaming";
             bindings = <
 &trans  &trans  &trans  &trans  &trans  &trans                        &trans      &trans      &trans      &trans        &trans      &trans
